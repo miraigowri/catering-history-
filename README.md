@@ -1,16 +1,113 @@
-# React + Vite
+Daily Service Notes
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple, practical web app to record daily catering and service work — built for real-world usage, not tech-heavy workflows.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+What is this app?
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Daily Service Notes helps workers quickly record:
 
-## Expanding the ESLint configuration
+Which date they worked
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Where the service happened
+
+How many people were involved (count)
+
+
+That’s it. No accounts, no ads, no confusion.
+
+This app replaces:
+
+Paper notebooks
+
+WhatsApp self-messages
+
+Random notes apps
+
+
+And works even if users type in Tamil, English, or Tanglish.
+
+
+---
+
+Why this app exists
+
+In catering and service work:
+
+Places change every service
+
+Payments are often collected in bulk (after 10–30 services)
+
+People forget past work details
+
+
+This app keeps a clean, reliable record so nothing is lost.
+
+
+---
+
+Core Features
+
+Add service entries with:
+
+Date
+
+Place name
+
+Count (number only)
+
+
+One-click Today Entry
+
+Unlimited entries (100+ supported)
+
+Data saved locally (no internet required)
+
+Optional voice input for place name
+
+Tamil (TN-TN)
+
+English (EN-IN)
+
+
+Supports Tamil / English / Tanglish text naturally
+
+Simple UI — usable by anyone
+
+
+
+---
+
+What this app is NOT
+
+❌ Not a meal tracker
+
+❌ Not an employee management system
+
+❌ Not an accounting app
+
+
+It is a daily service history log.
+
+
+---
+
+Example Entry
+
+S.No	Date	Place Name	Count
+
+1	10-02-2026	Padi Annai Mahal	3
+
+
+
+---
+
+Tech Stack
+
+React (Vite)
+
+LocalStorage (for persistence)
+
+Web Speech API (for voice input)
